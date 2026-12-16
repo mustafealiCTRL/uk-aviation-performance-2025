@@ -1,7 +1,7 @@
 # UK Aviation Performance Analysis | 2025
 ## Dashboard Preview
 
-![UK Aviation Performance Dashboard](dashboard.png)
+![UK Aviation Performance Dashboard](Dashboard.png)
 ## 1. Project Overview
 
 This project analyses UK aviation performance throughout 2025, focusing on flight volumes, cancellations, average delays and differences between airlines and airports.
